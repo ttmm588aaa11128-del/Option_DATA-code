@@ -9,7 +9,7 @@ import pandas as pd
 import numpy as np
 import sys
 import io
-import sys
+
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.options import Options
